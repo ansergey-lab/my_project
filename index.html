@@ -7,14 +7,56 @@
  <meta property ="og:image" content ="assets/icons/Лого.png">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Avion</title>
+ <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
  <link rel ="stylesheet" href="src/style/style.css">
+ <link rel="stylesheet" href="styles/mobile.css" media="screen and (max-width:1024px)">
  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
 </head>
 <body>
 <header class="header">
-<div class="header__logo"><img src="assets/icons/Search.png" alt="Кнопка поиска" width="20" height="20"></div>
-<h1 class="header__logo">Avion</h1>
-<div><img src="assets/icons/Shopping--cart.png" alt="Кнопка корзины"><img src="assets/icons/User--avatar.png" alt="Личный кабинет"></div>
+<div class="header_title">
+ <div class="header__logo"><img src="assets/icons/Search.png" alt="Кнопка поиска" width="20" height="20"></div>
+ <h1 class="header__logo">Avion</h1>
+ <div><img src="assets/icons/Shopping--cart.png" alt="Кнопка корзины"><img src="assets/icons/User--avatar.png" alt="Личный кабинет"></div>
+</div>
+<div class="container">
+ <div class="header__inner">
+ <a href="#" class="logo">
+ <img src="logo.svg" alt="Логотип" width="120" height="40">
+ </a>
+
+ <!-- Гамбургер-кнопка (видна на планшетах и мобильных) -->
+ <button class="menu-toggle" id="menuToggle" aria-label="Открыть
+меню" aria-expanded="false">
+ <span class="menu-toggle__line"></span>
+ <span class="menu-toggle__line"></span>
+ <span class="menu-toggle__line"></span>
+ </button>
+
+ <!-- Основная навигация -->
+<nav class="nav" id="mainNav">
+<ul class="nav__list">
+<li class="nav__item">
+<a href="#" class="nav__link active">Главная</a>
+</li>
+<li class="nav__item">
+ <a href="#" class="nav__link">О проекте</a>
+</li>
+<li class="nav__item">
+ <a href="#" class="nav__link">Услуги</a>
+</li><li class="nav__item">
+ <a href="#" class="nav__link">Портфолио</a>
+</li>
+<li class="nav__item">
+ <a href="#" class="nav__link">Контакты</a>
+</li>
+</ul>
+</nav>
+
+ <!-- Кнопка CTA (только для десктопа) -->
+ <button class="btn btn--primary header__cta">Заказать</button>
+</div>
+</div>
 </header>
 <nav class="header__nav">
   <ul class="nav__list">
@@ -28,7 +70,7 @@
   </ul>
 </nav>
 
-<main>
+<main class="main">
   <article class="card content-grid__container">
     <section><h2 class="card__title content-card">The furniture brand for the future, with timeless designs</h2>
       <button class="button">
@@ -187,5 +229,7 @@ ranges, sales, pop up&nbsp;stores and more</p>
     <div><img class="backgr" src="assets/icons/Logo--linkedin.png" alt="Лого линкед"><img class="backgr" src="assets/icons/Logo--skype.png" alt="Лого скайпа"><img class="backgr" src="assets/icons/Logo--pinterest.png" alt="Лого пинтереста"></div>
   </section>
   </footer>
+<script src="scripts/menu.js"></script>
+<button class="scroll-top" id="scrollTop" aria-label="Наверх"></button>
 </body>
 </html>
